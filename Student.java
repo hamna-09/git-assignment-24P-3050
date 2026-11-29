@@ -1,20 +1,5 @@
-public class Student {
-
-    String name;
-    String rollNumber;
-    double marks;
-
-    Student(String name, String rollNumber, double marks) {
-        this.name = name;
-        this.rollNumber = rollNumber;
-        this.marks = marks;
-    }
-
-    double average() {
-        return marks;
-    }
 String grade() {
-    if (average() >= 90) {
+    if (average() >= 85) {
         return "A";
     } else if (average() >= 80) {
         return "B";
@@ -25,5 +10,4 @@ String grade() {
     } else {
         return "F";
     }
-}
 }
